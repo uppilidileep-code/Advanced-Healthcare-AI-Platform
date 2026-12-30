@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Healthcare AI Platform</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf4f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #00000020;
+        }
+
+        h1 {
+            text-align: center;
+            color: #087f8c;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px;
+            background: #087f8c;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #05616b;
+        }
+
+        .note {
+            text-align: center;
+            color: #777;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        @media(max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Healthcare AI Platform</h1>
+
+    <p class="subtitle">
+        AI-Powered Healthcare Analytics and Risk Prediction
+    </p>
+
+    <form action="/predict" method="POST">
+
+        <div class="grid">
+
+            <div>
+                <label>Age</label>
+                <input type="number" name="age" min="18" max="84" required>
+            </div>
+
+            <div>
+                <label>Gender</label>
+                <select name="gender" required>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Height (cm)</label>
+                <input type="number" name="height" min="145" max="194" step="0.1" required>
+            </div>
+
+            <div>
+                <label>Weight (kg)</label>
+                <input type="number" name="weight" min="40" max="119" step="0.1" required>
+            </div>
+
+            <div>
+                <label>Blood Pressure</label>
+                <input type="number" name="blood_pressure" min="90" max="179" required>
+            </div>
+
+            <div>
+                <label>Heart Rate</label>
+                <input type="number" name="heart_rate" min="55" max="119" required>
+            </div>
+
+            <div>
+                <label>Blood Sugar</label>
+                <input type="number" name="blood_sugar" min="70" max="249" required>
+            </div>
+
+            <div>
+                <label>Cholesterol</label>
+                <input type="number" name="cholesterol" min="120" max="299" required>
+            </div>
+
+            <div>
+                <label>Smoking</label>
+                <select name="smoking">
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Family History</label>
+                <select name="family_history">
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button type="submit">
+            Predict Health Risk
+        </button>
+
+    </form>
+
+    <p class="note">
+        Educational demonstration only. This tool does not provide medical diagnosis.
+    </p>
+
+</div>
+
+</body>
+</html>
